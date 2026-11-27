@@ -1,5 +1,5 @@
 import React, { useContext, useEffect } from "react"
-import { AdminContext } from "../../context/Admincontext";
+import { AdminContext } from "../../context/AdminContext";
 function DoctorsList() {
   const {doctors,adminToken,getAllDoctors,changeAvailability}=useContext(AdminContext)
   useEffect(()=>{

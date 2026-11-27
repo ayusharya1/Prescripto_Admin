@@ -1,7 +1,7 @@
 import React from 'react'
 import {assets} from "../assets/assets_admin/assets"
 import { useContext } from 'react'
-import { AdminContext } from '../context/Admincontext'
+import { AdminContext } from '../context/AdminContext'
 import { useNavigate } from 'react-router-dom'
 import { DoctorContext } from '../context/DoctorContext'
 function Navbar() {

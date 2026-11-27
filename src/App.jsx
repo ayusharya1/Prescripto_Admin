@@ -1,8 +1,8 @@
 import React from 'react'
-import Login from './pages/login'
+import Login from './pages/Login'
 import { ToastContainer } from 'react-toastify';
 import { useContext } from 'react';
-import { AdminContext } from './context/Admincontext';
+import { AdminContext } from './context/AdminContext';
 import Navbar from './components/Navbar';
 import Sidebar from './components/Sidebar';
 import { Route, Routes } from 'react-router-dom';
