@@ -8,7 +8,7 @@ const AdminContextProvider=(props)=>{
     const [adminToken,setAdminToken]=useState(localStorage.getItem('adminToken')?localStorage.getItem('adminToken'):'')
     const [appointments,setAppointments]=useState([])
     const [dashData,setDashData]=useState(false)
-    const backendUrl=import.meta.env.VITE_BACKEND_URL
+    const backendUrl=import.meta.env.VITE_BACKEND_URL || "https://prescripto-7t3n.onrender.com"
 
     //to get all doctors data
 const [doctors,setDoctors]=useState([])    

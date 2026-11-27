@@ -6,7 +6,7 @@ import { toast } from "react-toastify";
 
 export const DoctorContext=createContext()
 const DoctorContextProvider=(props)=>{
-    const backendUrl=import.meta.env.VITE_BACKEND_URL
+    const backendUrl=import.meta.env.VITE_BACKEND_URL || "https://prescripto-7t3n.onrender.com"
     const [dToken,setDToken]=useState(localStorage.getItem('doctorToken')?localStorage.getItem('doctorToken'):'')
     const [appointments,setAppointments]=useState([])
     const [dashData,setDashData]=useState(false)
